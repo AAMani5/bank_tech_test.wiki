@@ -1,0 +1,1 @@
+After writing user stories, I drew the domain models and their associations.
